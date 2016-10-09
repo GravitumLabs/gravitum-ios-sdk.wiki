@@ -16,11 +16,12 @@
 ## *SetUserId* ##
 SetUserId is optional method. You may provide your own user id as the unique user id for Gravitum service or you have your own web server with the custom player authentication), otherwise, it will be generated automatically. Just make sure, that the Id you provide will be unique for each user.
 
-*** Parameters ***
+**Parameters**:
 
 **NSString** *newUserId* - unique user Id depending on your implementation.
 
-*** Example ***
+
+**Example**:
 
 ```ruby
 #!Objective C
@@ -34,11 +35,12 @@ Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
 ## *SetUserName* ##
 To provide the user name use *SetUserName* method with the string name. Unlike the used Id, user name may not be unique. What name to provide is up to you without any restrictions.
 
-*** Parameters ***
+**Parameters**:
 
 **String** *userName* - user Name depending on your implementation.
 
-*** Example ***
+
+**Example**:
 
 ```ruby
 #!Objective C
@@ -52,11 +54,12 @@ Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
 ## *SetUserFacebook* ##
 Set user Facebook Id via *SetFacebookId* method call. The common approach if to get the user Facebook Id from Facebook SDK itself and provide to Gravitum Analytics.
 
-*** Parameters ***
+**Parameters**:
 
 **NSString** *facebookId* - the user Id from Facebook SDK.
 
-*** Example ***
+
+**Example**:
 
 ```ruby
 #!Objective C
@@ -70,11 +73,12 @@ Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
 ## *SetDevicePushToken* ##
 If you have your own push notifications service implementation, you may use SetDevicePushToken method to provide the unique Id for each user device. If you don't pass any particular token, the Gravitum will generate push token by itself according to the Google Cloud Messaging SenderId you provided with the Init method.
 
-*** Parameters ***
+**Parameters**:
 
 **NSString** *pushToken* - the push token for current user device provided from your push notification service.
 
-*** Example ***
+
+**Example**:
 
 ```ruby
 #!Objective C
@@ -88,13 +92,14 @@ Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
 ## *SetUserBirthday* ##
 The name of this method speaks for itself. Provide the user birthday via *int*'s.
 
-*** Parameters ***
+**Parameters**:
 
 **int** *userBirthDay* - day of birth for current user.
 **int** *userBirthMonth* - month of birth for current user.
 **int** *userBirthYear* - year of birth for current user.
 
-*** Example ***
+
+**Example**:
 
 ```ruby
 Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
@@ -109,11 +114,12 @@ Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
 ## *SetUserGender* ##
 The name of this method speaks for itself. Provide the user gender via *Gender* enum constant.
 
-*** Parameters ***
+**Parameters**:
 
 **(Gender*)** *gender* - the gender of the current user.
 
-*** Example ***
+
+**Example**:
 
 ```ruby
 #!Objective C
@@ -127,7 +133,7 @@ Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
 ## *initWithParamatters* & *Init* ##
 The main required methods you need to call to set up Gravitum Analytics. To properly initialize Gravitum iOS SDK add the following code to the *didFinishLaunchingWithOptions* method on your AppDelegate.m class.
 
-*** Parameters ***
+**Parameters**:
 
 **NSString** *AppToken* - the App Token from your Gravitum Developer Dashboard.
 
@@ -135,7 +141,8 @@ The main required methods you need to call to set up Gravitum Analytics. To prop
 
 **NSString** *SenderId* - Sender ID (not necessarily).
 
-*** Example ***
+
+**Example**:
 
 ```ruby
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
@@ -154,11 +161,12 @@ The main required methods you need to call to set up Gravitum Analytics. To prop
 ## *SendEvent* ##
 The simplest way to send events. Use this method if you don't need to send the data with your event. When just the event Id will be enough for you.
 
-*** Parameters ***
+**Parameters**:
 
 **NSString** *eventId* - unique event Id depending on your implementation.
 
-*** Example ***
+
+**Example**:
 
 ```ruby
 #!Objective C
@@ -174,13 +182,14 @@ or
 ## *SendEvent* (with event data)##
 Send an event with provided Id and event data. You will track this event in your Autopush Developer Dashboard.
 
-*** Parameters ***
+**Parameters**:
 
 **String** *eventId* - unique event Id depending on your implementation.
 
 **NSMutableDictionary<NSString*,NSObject*>** *eventData* - you can provide any event data you want as a NSDictionary. What data to send with analytics event depends on your game project.
 
-*** Example ***
+
+**Example**:
 
 ```ruby
 #!Objective C
@@ -193,7 +202,7 @@ Send an event with provided Id and event data. You will track this event in your
 ## *SendPurchaseEvent* ##
 One more specific Analytics event type is Purchase event. The common approach is to track the In-App Purchases with such kind of events. So, send this event every success In-App Purchase. Provide the product Id, price and the currency code of the real In-App Purchase. All these events you will find in one place in Gravitum Dashboard.
 
-*** Parameters ***
+**Parameters**:
 
 **String** *eventId* - unique In-App product Id.
 
@@ -201,7 +210,8 @@ One more specific Analytics event type is Purchase event. The common approach is
 
 **String** *currency* - user locale currency code.
 
-*** Example ***
+
+**Example**:
 
 ```ruby
 #!Objective C
@@ -219,7 +229,8 @@ or
 ## *SessionStart* ##
 To setup session tracking you have to add two method calls in the right places of your *AppDelegate.m* class. The first one is *SessionStart*. Add this method to *applicationDidBecomeActive* method
 
-*** Example ***
+
+**Example**:
 
 ```ruby
 #!Objective C
@@ -231,7 +242,8 @@ To setup session tracking you have to add two method calls in the right places o
 ## *SessionEnd* ##
 This method used for sending the request to the server about game session stop. *SessionEnd* method should be called from *applicationWillResignActive* method of your main activity.
 
-*** Example ***
+
+**Example**:
 
 ```ruby
 #!Objective C
