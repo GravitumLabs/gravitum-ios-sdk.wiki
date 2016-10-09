@@ -4,15 +4,15 @@ The starting point is to create the brand new Xcode application project. But sin
 
 **1.**  Drug and drop Library files to your project files, as at a picture
 
-![Drag_&_Drop.png](https://bitbucket.org/repo/eqr5aR/images/2934060367-Drag_&_Drop.png)
+![Drag_&_Drop.png](http://gravitum.com/images/github/IOS/2934060367-Drag_&_Drop.png)
 
 **2.** Pop-up with options to add files will appear. Make sure, that in Destination the "Copy times if needed" box is checked.
 
-![Copy_if_needed.png](https://bitbucket.org/repo/eqr5aR/images/4190810772-Copy_if_needed.png) 
+![Copy_if_needed.png](http://gravitum.com/images/github/IOS/4190810772-Copy_if_needed.png) 
 
 **3.** With library integrated, to make sure, that there no problem appeared - make testing build of an Application (cmd + B).
 
-![Test_build.png](https://bitbucket.org/repo/eqr5aR/images/3116941360-Test_build.png)
+![Test_build.png](http://gravitum.com/images/github/IOS/3116941360-Test_build.png
 
 ## Programming guidelines ##
 ### SDK Initialization ###
@@ -90,7 +90,7 @@ The last but not least is session tracking feature of Gravitum Service. To setup
     [[Analytics getAnalytics] SessionEnd];
 }
 ```
-![SessionTracking.png](https://bitbucket.org/repo/eqr5aR/images/2405111231-SessionTracking.png)
+![SessionTracking.png](http://gravitum.com/images/github/IOS/2405111231-SessionTracking.png)
 **Important:** You shouldn't send any event according to tracking session length. All the duration tracking events will be sent under the hood. Game session metrics you will find in your Gravitum Developer Dashboard. If you need more detailed information about each API, you can find all the SDK API References [here](https://bitbucket.org/autopushteam/gravitum-ios-sdk/wiki/API%20Reference).
 
 
