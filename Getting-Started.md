@@ -91,6 +91,6 @@ The last but not least is session tracking feature of Gravitum Service. To setup
 }
 ```
 ![SessionTracking.png](http://gravitum.com/images/github/IOS/2405111231-SessionTracking.png)
-**Important:** You shouldn't send any event according to tracking session length. All the duration tracking events will be sent under the hood. Game session metrics you will find in your Gravitum Developer Dashboard. If you need more detailed information about each API, you can find all the SDK API References [here](https://bitbucket.org/autopushteam/gravitum-ios-sdk/wiki/API%20Reference).
+**Important:** You shouldn't send any event according to tracking session length. All the duration tracking events will be sent under the hood. Game session metrics you will find in your Gravitum Developer Dashboard. If you need more detailed information about each API, you can find all the SDK API References [here](https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/API-Reference).
 
 
