@@ -12,7 +12,7 @@ The starting point is to create the brand new Xcode application project. But sin
 
 **3.** With library integrated, to make sure, that there no problem appeared - make testing build of an Application (cmd + B).
 
-![Test_build.png](http://gravitum.com/images/github/IOS/3116941360-Test_build.png
+![Test_build.png](http://gravitum.com/images/github/IOS/3116941360-Test_build.png)
 
 ## Programming guidelines ##
 ### SDK Initialization ###
