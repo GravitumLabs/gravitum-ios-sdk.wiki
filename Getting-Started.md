@@ -18,7 +18,7 @@ The starting point is to create the brand new Xcode application project. But sin
 ### SDK Initialization ###
 Let's move to the actual programming and start with the SDK initialisation. To properly initialise Gravitum iOS SDK and the following code to the *didFinishLaunchingWithOptions* method on your *AppDelegate.m* class.
 
-```
+```ruby
 #!Objective C
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
@@ -51,14 +51,14 @@ Now we have done with SDK initialisation and ready to go with the events trackin
 ### Events Tracking ###
 The simplest way to send events shown below. Use this method if you *don't* need to send the data with your event. When just the event Id will be enough for you. Take a look at the following code snippet
 
-```
+```ruby
 #!Objective C
 
 [[Analytics getAnalytics] SendEvent:@"First_Start"];
 ```
 To send custom event with data *bundle* use following code sample. You can provide any event data you want as a NSDictionary or NSMutableDictionary. What data to send with analytics event depends on your game project.
 
-```
+```ruby
 #!Objective C
 
     NSMutableDictionary<NSString*,NSObject*>* eventData = [[NSMutableDictionary<NSString*,NSObject*> alloc] init];
@@ -68,14 +68,14 @@ To send custom event with data *bundle* use following code sample. You can provi
 ```
 One more specific Analytics avant type is *Purchase event*. The common approach is to track the In-App Purchases with such kind of events. So, send this event every success In-App Purchase. Provide the *product Id, price* and the *currency code* of the real In-App Purchase. All these events you will find in one place in Gravitum Dashboard. *Purchase event* use example is following
 
-```
+```ruby
 #!Objective C
 
 [[Analytics getAnalytics] SendMonetaryEvent:@"coins" price:0.99 currency:@"USD"];
 ```
 ## Session Tracking ##
 The last but not least is session tracking feature of Gravitum Service. To setup tracking you have to add two method calls in the right places of your *AppDelegate.m* class. The first one is *[[Analytics getAnalytics] SessionStart];*. Add this method to *applicationDidBecomeActive* method as shown below.
-```
+```ruby
 #!Objective C
 
 - (void)applicationDidBecomeActive:(UIApplication *)application {
@@ -83,7 +83,7 @@ The last but not least is session tracking feature of Gravitum Service. To setup
 }
 ```
 *[[Analytics getAnalytics] SessionEnd];* method should be called from *applicationWillResignActive* method from you main activity.
-```
+```ruby
 #!Objective C
 
 - (void)applicationWillResignActive:(UIApplication *)application {
