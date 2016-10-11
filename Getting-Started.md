@@ -32,6 +32,7 @@ Let's move to the actual programming and start with the SDK initialisation. To p
     [analytics SetUserId:   userID];
     [analytics SetUserName: userName;
     [analytics SetGender:   (Gender*)userGender];
+    [analytics SetFacebookId: facebookId];
     [analytics SetBirthday: userBirthDay 
                  monthBorn: userBirthMonth 
                   yearBorn: userBirthYear
@@ -55,6 +56,8 @@ Let's move to the actual programming and start with the SDK initialisation. To p
 * The very first optional method is *SetUserId*. You may provide your own user id in certain cases (e.g. you want to use Google Play Services/Game Center player id as the unique user id for Gravitum service or you have your own web server with the custom player authentication), otherwise, it will be generated automatically. Just make sure, that the Id you provide will be unique for each user.
 
 * To provide the user name use *SetUserName* method with the string name. Unlike the used Id, user name may not be unique. What name to provide is up to you without any restrictions.
+
+* Set user's Facebook Id via *SetFacebookId* method call. The common approach if to get the user Facebook Id from Facebook SDK itself and provide it to Gravitum Analytics.
 
 * Last two *SetBirthday* and *SetGender* speak for themselves. For e.g  [analytics SetGender:(Gender*)Male]; and [analytics SetBirthday:12 monthBorn:02 yearBorn:1987];
 
