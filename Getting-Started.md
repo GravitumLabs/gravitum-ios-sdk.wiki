@@ -56,13 +56,13 @@ Let's move to the actual programming and start with the SDK initialisation. To p
 
 * To provide the user name use *SetUserName* method with the string name. Unlike the used Id, user name may not be unique. What name to provide is up to you without any restrictions.
 
-* Last two *SetBirthday* and *SetGender* speak for themselves. For e.g  [analytics SetGender:(Gender*)Male];[analytics SetBirthday:12 monthBorn:02 yearBorn:1987];
+* Last two *SetBirthday* and *SetGender* speak for themselves. For e.g  [analytics SetGender:(Gender*)Male]; and [analytics SetBirthday:12 monthBorn:02 yearBorn:1987];
 
 Now we are done with SDK initialization and are ready to setup events tracking.
 
 
 ### Events Tracking ###
-The simplest way to send events shown below. Use this method if you *don't* need to send the data with your event. When just the event Id will be enough for you. Take a look at the following code snippet
+The simplest way to send events is shown below. Use this method if you *don't* need to send any parameters with your event. Please use this when just the event ID will be enough for you. Take a look at the following code snippet
 
 ```ruby
 #!Objective C
