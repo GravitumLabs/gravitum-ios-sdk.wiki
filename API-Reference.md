@@ -33,7 +33,7 @@ Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
 ```
 
 ## *SetUserName* ##
-To provide the user name use *SetUserName* method with the string name. Unlike the used Id, user name may not be unique. What name to provide is up to you without any restrictions.
+To provide the user name use *SetUserName* method with the string name. Unlike the user ID, user name may not be unique. What name to provide is up to you without any restrictions.
 
 **Parameters**:
 
@@ -135,11 +135,11 @@ The main required methods you need to call to set up Gravitum Analytics. To prop
 
 **Parameters**:
 
-**NSString** *AppToken* - the App Token from your Gravitum Developer Dashboard.
+**NSString** *AppToken* - the App Token provided to you by Gravitum.
 
-**NSString** *AppSecret* - the App Secret from your Gravitum Developer Dashboard.
+**NSString** *AppSecret* - the App Token provided to you by Gravitum.
 
-**NSString** *SenderId* - Sender ID (not necessarily).
+**NSString** *SenderId* - Please use @"" for now. This is in for a future feature.
 
 
 **Example**:
@@ -159,7 +159,7 @@ The main required methods you need to call to set up Gravitum Analytics. To prop
 
 
 ## *SendEvent* ##
-The simplest way to send events. Use this method if you don't need to send the data with your event. When just the event Id will be enough for you.
+The simplest way to send events. Use this method if you don't need to send any data/parameters with your event. When just the event Id will be enough for you.
 
 **Parameters**:
 
@@ -180,7 +180,7 @@ or
 ```
 
 ## *SendEvent* (with event data)##
-Send an event with provided Id and event data. You will track this event in your Autopush Developer Dashboard.
+Send an event with provided Id and event data/params.
 
 **Parameters**:
 
@@ -200,7 +200,7 @@ Send an event with provided Id and event data. You will track this event in your
 ```
 
 ## *SendPurchaseEvent* ##
-One more specific Analytics event type is Purchase event. The common approach is to track the In-App Purchases with such kind of events. So, send this event every success In-App Purchase. Provide the product Id, price and the currency code of the real In-App Purchase. All these events you will find in one place in Gravitum Dashboard.
+This specific Analytics event type is used to record a Purchase event. The common approach is to track the In-App Purchases with such kind of events. So, send this event on every successful In-App Purchase. Provide the product Id, price and the currency code of the real In-App Purchase. All these events you will find in one place in Gravitum Dashboard.
 
 **Parameters**:
 
@@ -208,7 +208,7 @@ One more specific Analytics event type is Purchase event. The common approach is
 
 **double** *price* - In-App product price.
 
-**String** *currency* - user locale currency code.
+**String** *currency* - user locale currency code. Please use [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217)
 
 
 **Example**:
@@ -240,7 +240,7 @@ To setup session tracking you have to add two method calls in the right places o
 ```
 
 ## *SessionEnd* ##
-This method used for sending the request to the server about game session stop. *SessionEnd* method should be called from *applicationWillResignActive* method of your main activity.
+This method is used for sending the request to the server about game session stop. *SessionEnd* method should be called from *applicationWillResignActive* method of your main activity.
 
 
 **Example**:
