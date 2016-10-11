@@ -51,8 +51,8 @@ Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
 [analytics Init];
 ```
 
-## *SetUserFacebook* ##
-Set user Facebook Id via *SetFacebookId* method call. The common approach if to get the user Facebook Id from Facebook SDK itself and provide to Gravitum Analytics.
+## *SetFacebookId* ##
+Set user's Facebook Id via *SetFacebookId* method call. The common approach if to get the user Facebook Id from Facebook SDK itself and provide to Gravitum Analytics.
 
 **Parameters**:
 
