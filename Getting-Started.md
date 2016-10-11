@@ -50,6 +50,17 @@ Let's move to the actual programming and start with the SDK initialisation. To p
 
 *[analytics Init]*  - This method, initializes Gravitum Analytics. Please do not forget to call this method.
 
+**Important:** Let us briefly review the optional methods.
+
+* The very first optional method is *SetUserId*. You may provide your own user id in certain cases (e.g. you want to use Google Play Services/Game Center player id as the unique user id for Gravitum service or you have your own web server with the custom player authentication), otherwise, it will be generated automatically. Just make sure, that the Id you provide will be unique for each user.
+
+* To provide the user name use *SetUserName* method with the string name. Unlike the used Id, user name may not be unique. What name to provide is up to you without any restrictions.
+
+* Last two *SetBirthday* and *SetGender* speak for themselves. Provide the user birthday via *System.DateTime* object and user gender via Gravitum.Analytics.Gender enum.
+
+Now we are done with SDK initialization and are ready to setup events tracking.
+
+
 **Important:** All the method calls between *[analytics initWithParameters]*  and *[analytics Init]* methods - are optional methods. Those methods used to set additional user metadata.
 
 Now we have done with SDK initialisation and ready to go with the events tracking.
