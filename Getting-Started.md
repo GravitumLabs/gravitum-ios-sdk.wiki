@@ -69,7 +69,7 @@ The simplest way to send events is shown below. Use this method if you *don't* n
 
 [[Analytics getAnalytics] SendEvent:@"First_Start"];
 ```
-To send custom event with data *bundle* use following code sample. You can provide any event data you want as a NSDictionary or NSMutableDictionary. What data to send with analytics event depends on your game project.
+To send a custom event with a data *bundle* (i.e. custom params) use the following code sample. You can provide any event data you want as a NSDictionary or NSMutableDictionary. What data to send with an analytics event depends on your game project.
 
 ```ruby
 #!Objective C
@@ -79,7 +79,9 @@ To send custom event with data *bundle* use following code sample. You can provi
     [eventData setValue:[NSNumber numberWithInteger:10101] forKey:@"custom_int_data"];
     [[Analytics getAnalytics] SendEvent:@"sample_event" data:eventData];
 ```
-One more specific Analytics avant type is *Purchase event*. The common approach is to track the In-App Purchases with such kind of events. So, send this event every success In-App Purchase. Provide the *product Id, price* and the *currency code* of the real In-App Purchase. All these events you will find in one place in Gravitum Dashboard. *Purchase event* use example is following
+One more specific Analytics avant type is a *Purchase event*. The common approach is to track the In-App Purchases with such kind of events. So, send this event on every successful In-App Purchase. Provide the *product Id, price* and the *currency code* of the real In-App Purchase. These events are separately captured from ordinary gameplay or custom events.
+
+Please use 3digit [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) currency codes.
 
 ```ruby
 #!Objective C
