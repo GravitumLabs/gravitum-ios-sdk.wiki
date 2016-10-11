@@ -81,7 +81,7 @@ To send a custom event with a data *bundle* (i.e. custom params) use the followi
 ```
 One more specific Analytics avant type is a *Purchase event*. The common approach is to track the In-App Purchases with such kind of events. So, send this event on every successful In-App Purchase. Provide the *product Id, price* and the *currency code* of the real In-App Purchase. These events are separately captured from ordinary gameplay or custom events.
 
-Please use 3digit [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) currency codes.
+For currency code: please use 3digit [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217)codes.
 
 ```ruby
 #!Objective C
@@ -106,6 +106,6 @@ The last but not least is session tracking feature of Gravitum Service. To setup
 }
 ```
 ![SessionTracking.png](http://gravitum.com/images/github/IOS/2405111231-SessionTracking.png)
-**Important:** You shouldn't send any event according to tracking session length. All the duration tracking events will be sent under the hood. Game session metrics you will find in your Gravitum Developer Dashboard. If you need more detailed information about each API, you can find all the SDK API References [here](https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/API-Reference).
+**Important:** You shouldn't send any events recording session lengths. All the duration tracking events will be sent under the hood. If you need more detailed information about each API, you can find all the SDK API References [here](https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/API-Reference).
 
 
