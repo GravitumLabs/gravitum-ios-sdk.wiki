@@ -46,9 +46,9 @@ Let's move to the actual programming and start with the SDK initialisation. To p
 *[analytics initWithParameters]* requires the following parameters:
 - AppToken: Provided to you by Gravitum
 - AppSecret:Provided to you by Gravitum 
-- SenderID: Please use "". This is in place for a future feature.
+- SenderID: Please use @"". This is in place for a future feature.
 
-*[analytics Init]*  - method, which begins the Gravitum Analytics initialization.
+*[analytics Init]*  - This method, initializes Gravitum Analytics. Please do not forget to call this method.
 
 **Important:** All the method calls between *[analytics initWithParameters]*  and *[analytics Init]* methods - are optional methods. Those methods used to set additional user metadata.
 
