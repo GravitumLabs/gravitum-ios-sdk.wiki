@@ -16,7 +16,7 @@ The starting point is to create the brand new Xcode application project. But sin
 
 ## Programming guidelines ##
 ### SDK Initialization ###
-Let's move to the actual programming and start with the SDK initialisation. To properly initialise Gravitum iOS SDK and the following code to the *didFinishLaunchingWithOptions* method on your *AppDelegate.m* class.
+Let's move to the actual programming and start with the SDK initialisation. To properly initialise Gravitum iOS SDK and the following code to the *didFinishLaunchingWithOptions* method of your *AppDelegate.m* class.
 
 ```ruby
 #!Objective C
