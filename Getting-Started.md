@@ -6,11 +6,11 @@ The starting point is to create the brand new Xcode application project. But sin
 
 ![Drag_&_Drop.png](http://gravitum.com/images/github/IOS/2934060367-Drag_&_Drop.png)
 
-**2.** Pop-up with options to add files will appear. Make sure, that in Destination the "Copy times if needed" box is checked.
+**2.** Pop-up with options to add files will appear. Make sure, that in Destination the "Copy items if needed" box is checked.
 
 ![Copy_if_needed.png](http://gravitum.com/images/github/IOS/4190810772-Copy_if_needed.png) 
 
-**3.** With library integrated, to make sure, that there no problem appeared - make testing build of an Application (cmd + B).
+**3.** With library integrated, to make sure, that there are no problems - make a test build of the Application (cmd + B). There should be no errors.
 
 ![Test_build.png](http://gravitum.com/images/github/IOS/3116941360-Test_build.png)
 
