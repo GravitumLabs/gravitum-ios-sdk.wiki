@@ -56,14 +56,10 @@ Let's move to the actual programming and start with the SDK initialisation. To p
 
 * To provide the user name use *SetUserName* method with the string name. Unlike the used Id, user name may not be unique. What name to provide is up to you without any restrictions.
 
-* Last two *SetBirthday* and *SetGender* speak for themselves. Provide the user birthday via *System.DateTime* object and user gender via Gravitum.Analytics.Gender enum.
+* Last two *SetBirthday* and *SetGender* speak for themselves. For e.g  [analytics SetGender:(Gender*)Male];[analytics SetBirthday:12 monthBorn:02 yearBorn:1987];
 
 Now we are done with SDK initialization and are ready to setup events tracking.
 
-
-**Important:** All the method calls between *[analytics initWithParameters]*  and *[analytics Init]* methods - are optional methods. Those methods used to set additional user metadata.
-
-Now we have done with SDK initialisation and ready to go with the events tracking.
 
 ### Events Tracking ###
 The simplest way to send events shown below. Use this method if you *don't* need to send the data with your event. When just the event Id will be enough for you. Take a look at the following code snippet
