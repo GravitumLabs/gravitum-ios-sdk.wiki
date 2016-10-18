@@ -10,7 +10,16 @@ The starting point is to create the brand new Xcode application project. But sin
 
 ![Copy_if_needed.png](http://gravitum.com/images/github/IOS/4190810772-Copy_if_needed.png) 
 
-**3.** With library integrated, to make sure, that there are no problems - make a test build of the Application (cmd + B). There should be no errors.
+**3. **Add *SystemConfiguration.framework* to your project. You can do it with following steps:
+
+1. In the project navigator, select your project.
+2. Select your target.
+3. Select the "Build Phases" tab.
+4. Open "Link Binaries With Libraries" expander.
+5. Click the + button.
+6. Select & add SystemConfiguration.framework.
+
+**4.** With library integrated, to make sure, that there are no problems - make a test build of the Application (cmd + B). There should be no errors.
 
 ![Test_build.png](http://gravitum.com/images/github/IOS/3116941360-Test_build.png)
 
