@@ -94,11 +94,10 @@ The simplest way to send events is shown below. Use this method if you *don't* n
 To send a custom event with a data *bundle* (i.e. custom params) use the following code sample. You can provide any event data you want as a NSDictionary or NSMutableDictionary. What data to send with an analytics event depends on your game project.
 
 ```objc
-
-    NSMutableDictionary<NSString*,NSObject*>* eventData = [[NSMutableDictionary<NSString*,NSObject*> alloc] init];
-    [eventData setValue:@"Hello_data" forKey:@"custom_string_data"];
-    [eventData setValue:[NSNumber numberWithInteger:10101] forKey:@"custom_int_data"];
-    [[Analytics getAnalytics] SendEvent:@"sample_event" data:eventData];
+NSMutableDictionary<NSString*,NSObject*>* eventData = [[NSMutableDictionary<NSString*,NSObject*> alloc] init];
+[eventData setValue:@"Hello_data" forKey:@"custom_string_data"];
+[eventData setValue:[NSNumber numberWithInteger:10101] forKey:@"custom_int_data"];
+[[Analytics getAnalytics] SendEvent:@"sample_event" data:eventData];
 ```
 One more specific Analytics avant type is a *Purchase event*. The common approach is to track the In-App Purchases with such kind of events. So, send this event on every successful In-App Purchase. Provide the *product Id, price* and the *currency code* of the real In-App Purchase. These events are separately captured from ordinary gameplay or custom events.
 
