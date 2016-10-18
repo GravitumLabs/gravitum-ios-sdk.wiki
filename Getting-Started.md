@@ -28,13 +28,11 @@ The starting point is to create the brand new Xcode application project. But sin
 
 First of all you need to #import Analytics.h:
 
-```
-#!Objective C
+```objc
 #import "include/Analytics/Analytics.h"
 ```
  If you imported Analytics.h file directly, without folders(include/Analytics) - just import it directly:
-```
-#!Objective C
+```objc
 #import "Analytics.h"
 ``` 
 ![importHeader.png](https://bitbucket.org/repo/eqr5aR/images/3847860698-importHeader.png)
