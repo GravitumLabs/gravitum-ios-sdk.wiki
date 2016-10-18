@@ -35,7 +35,7 @@ First of all you need to #import Analytics.h:
 ```objc
 #import "Analytics.h"
 ``` 
-![importHeader.png](http://bitbucket.org/repo/eqr5aR/images/3847860698-importHeader.png)
+![importHeader.png](http://gravitum.com/images/github/IOS/importHeader.png)
 
 Let's move to the actual programming and start with the SDK initialisation. To properly initialise Gravitum iOS SDK and the following code to the *didFinishLaunchingWithOptions* method of your *AppDelegate.m* class.
 
