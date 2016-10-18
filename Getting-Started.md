@@ -10,7 +10,7 @@ The starting point is to create the brand new Xcode application project. But sin
 
 ![Copy_if_needed.png](http://gravitum.com/images/github/IOS/4190810772-Copy_if_needed.png) 
 
-**3. **Add *SystemConfiguration.framework* to your project. You can do it with following steps:
+**3.** Add *SystemConfiguration.framework* to your project. You can do it with following steps:
 
 1. In the project navigator, select your project.
 2. Select your target.
