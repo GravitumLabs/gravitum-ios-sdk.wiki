@@ -25,6 +25,20 @@ The starting point is to create the brand new Xcode application project. But sin
 
 ## Programming guidelines ##
 ### SDK Initialization ###
+
+First of all you need to #import Analytics.h:
+
+```
+#!Objective C
+#import "include/Analytics/Analytics.h"
+```
+ If you imported Analytics.h file directly, without folders(include/Analytics) - just import it directly:
+```
+#!Objective C
+#import "Analytics.h"
+``` 
+![importHeader.png](https://bitbucket.org/repo/eqr5aR/images/3847860698-importHeader.png)
+
 Let's move to the actual programming and start with the SDK initialisation. To properly initialise Gravitum iOS SDK and the following code to the *didFinishLaunchingWithOptions* method of your *AppDelegate.m* class.
 
 ```ruby
