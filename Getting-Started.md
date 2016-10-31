@@ -99,7 +99,9 @@ NSMutableDictionary<NSString*,NSObject*>* eventData = [[NSMutableDictionary<NSSt
 [eventData setValue:[NSNumber numberWithInteger:10101] forKey:@"custom_int_data"];
 [[Analytics getAnalytics] SendEvent:@"sample_event" data:eventData];
 ```
-One more specific Analytics avant type is a *Purchase event*. The common approach is to track the In-App Purchases with such kind of events. So, send this event on every successful In-App Purchase. Provide the *product Id, price* and the *currency code* of the real In-App Purchase. These events are separately captured from ordinary gameplay or custom events.
+
+### Commercial Events Tracking ###
+One more specific Analytics event type is a *Purchase event*. The common approach is to track the In-App Purchases with such kind of events. So, send this event on every successful In-App Purchase. Provide the *product Id, price* and the *currency code* of the real In-App Purchase. These events are separately captured from ordinary gameplay or custom events.
 
 For currency code: please use 3digit [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217)codes.
 
