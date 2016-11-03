@@ -1,8 +1,8 @@
 ### **Push Notifications**
 
-Analytics Init method automaticaly registering with Apple Push Notification service(APNs), if you will turn them on with method *useNotifications*:
+Analytics Init method automatically registers with Apple Push Notification service(APNs), push notifications turned on with method *useNotifications*:
 
-```ruby
+```smalltalk
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     // Override point for customization after application launch.
 
@@ -31,9 +31,9 @@ Analytics Init method automaticaly registering with Apple Push Notification serv
 
 ```
 
-The next step will be send received from APNs yourDeviceToken. Also for analytics - listen for remote notifications. To implement this two steps copy code below and paste it to the *AppDelegate.m* script
+The next step will to be capture your deviceToken received from APNs and publish to Gravitum. Also for analytics - listen for remote notifications. To implement this two steps copy the code below and paste it to the *AppDelegate.m* script
 
-```ruby
+```objective-c
 -(void)application : (UIApplication *)app didRegisterForRemoteNotificationsWithDeviceToken:(nonnull NSData *)deviceToken{
     // NSLog(@"Registered! With Data: %@", deviceToken);
     [[Analytics getAnalytics] SetDevicePushTokenData:deviceToken];
@@ -48,13 +48,13 @@ The next step will be send received from APNs yourDeviceToken. Also for analytic
 }
 
 ```
-Result should be like at a screenshot:
+Result should be like the screenshot:
 ![](http://gravitum.com/images/github/IOS/1380822641-updateAppDelegate.png)
 
-Check if BundleIdentifier valid (with provisioning profile) 
+Check if BundleIdentifier is valid (with provisioning profile) 
 ![](http://gravitum.com/images/github/IOS/2883485339-paste_bundle_ID.png)
 
-Check code singing identity to automatic (developer or distribution) 
+Check code singning identity to automatic (developer or distribution) 
 ![](http://gravitum.com/images/github/IOS/2104043724-CodeSigning.png)
 
 Turn On *Push Notifications* in Capabilities 
