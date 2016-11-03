@@ -19,7 +19,7 @@ Let's import the SDK's core library into the project. All the following instruct
 5. Click the + button.
 6. Select & add SystemConfiguration.framework.
 
-**4.** With library integrated, to make sure, that there are no problems - make a test build of the Application (cmd + B). There should be no errors.
+**4.** With the library integrated, to make sure that there are no problems - make a test build of the Application (cmd + B). There should be no errors.
 
 ![Test_build.png](http://gravitum.com/images/github/IOS/3116941360-Test_build.png)
 
