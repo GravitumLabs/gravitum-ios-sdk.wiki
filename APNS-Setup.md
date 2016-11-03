@@ -1,6 +1,6 @@
 ### **Push Notifications**
 
-Analytics Init method automatically registers with Apple Push Notification service(APNs), push notifications turned on with method *useNotifications*:
+Analytics Init method automatically registers with Apple Push Notification service(APNs), push notifications are turned on with method *useNotifications*:
 
 ```smalltalk
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
