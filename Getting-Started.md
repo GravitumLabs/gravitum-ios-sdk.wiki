@@ -37,7 +37,7 @@ First of all you need to #import Analytics.h:
 ``` 
 ![importHeader.png](http://gravitum.com/images/github/IOS/importHeader.png)
 
-Let's move to the actual programming and start with the SDK initialisation. To properly initialise Gravitum iOS SDK and the following code to the *didFinishLaunchingWithOptions* method of your *AppDelegate.m* class.
+Let's move to the actual programming and start with the SDK initialization. To properly initialize the Gravitum iOS SDK add the following code to the *didFinishLaunchingWithOptions* method of your *AppDelegate.m* class.
 
 ```objc
 
@@ -69,7 +69,7 @@ Let's move to the actual programming and start with the SDK initialisation. To p
 - AppSecret:Provided to you by Gravitum 
 - SenderID: Please use @"". This is in place for a future feature.
 
-*[analytics Init]*  - This method, initializes Gravitum Analytics. Please do not forget to call this method.
+*[analytics Init]*  - This method initializes Gravitum Analytics. Please do not forget to call this method.
 
 **Important:** Let us briefly review the optional methods.
 
@@ -77,7 +77,7 @@ Let's move to the actual programming and start with the SDK initialisation. To p
 
 * To provide the user name use *SetUserName* method with the string name. Unlike the used Id, user name may not be unique. What name to provide is up to you without any restrictions.
 
-* Set user's Facebook Id via *SetFacebookId* method call. The common approach if to get the user Facebook Id from Facebook SDK itself and provide it to Gravitum Analytics.
+* Set user's Facebook Id via *SetFacebookId* method call. The common approach is to get the user Facebook Id from Facebook SDK itself and provide it to Gravitum Analytics.
 
 * Last two *SetBirthday* and *SetGender* speak for themselves. For e.g  [analytics SetGender:(Gender*)Male]; and [analytics SetBirthday:12 monthBorn:02 yearBorn:1987];
 
