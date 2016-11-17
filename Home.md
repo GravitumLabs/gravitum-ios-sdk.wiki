@@ -8,6 +8,8 @@ Start Here : [Getting Started](https://github.com/GravitumLabs/gravitum-ios-sdk/
 (Optional) Apple Push Notification Service(APNS) Initialization : [APNS Setup] (https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/APNS-Setup)
 
 
-### Guidelines to Events Insertion
-Events Insertion Document : [Level Based Game](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Standard-Events-Format)
+### Events Formatting Guideline
+We **strongly recommend** that you follow the following guide for event formats. 
+[Standard Events Format](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Standard-Events-Format)
+This guide (although written for c#) gives you the structure and format of the most common event types found in mobile gaming.
 
