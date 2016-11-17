@@ -7,3 +7,7 @@ Start Here : [Getting Started](https://github.com/GravitumLabs/gravitum-ios-sdk/
 
 Apple Push Notification Service(APNS) Initialization : [APNS Setup] (https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/APNS-Setup)
 
+
+### Guidelines to Events Insertion
+Events Insertion Document : [Level Based Game](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Standard-Events-Format)
+
