@@ -5,7 +5,7 @@ Gravitum is high volume and reliable analytics system for mobile applications. W
 
 Start Here : [Getting Started](https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/Getting-Started)
 
-Apple Push Notification Service(APNS) Initialization : [APNS Setup] (https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/APNS-Setup)
+(Optional) Apple Push Notification Service(APNS) Initialization : [APNS Setup] (https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/APNS-Setup)
 
 
 ### Guidelines to Events Insertion
