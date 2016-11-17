@@ -9,8 +9,8 @@ Start Here : [Getting Started](https://github.com/GravitumLabs/gravitum-ios-sdk/
 
 
 ### Events Formatting Guideline
-We **strongly recommend** that you follow the following guide for event formats.
+We **strongly recommend** that you follow the following guide for event formats. This guide (although written for c#) gives you the structure and format of the most common event types found in mobile gaming.
 
-[Standard Events Format](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Standard-Events-Format)
-This guide (although written for c#) gives you the structure and format of the most common event types found in mobile gaming.
+Standard Events Format Guide: [Events Format](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Standard-Events-Format)
+
 
