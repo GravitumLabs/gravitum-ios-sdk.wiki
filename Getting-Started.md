@@ -85,7 +85,13 @@ Let's move to the actual programming and start with the SDK initialization. To p
 You can set custom unique fields for each user. This fields will be used for filtering the segments from the audience of your application. Important: You can set **up to 15 custom fields for each user**.
 
 ![SetCustomFields.png](http://gravitum.com/images/github/IOS/Gravitum-IOS-SetCustomFields.png)
+```objc
+NSMutableDictionary <NSString*, NSObject *> * customPlayerProperties = [[NSMutableDictionary <NSString*, NSObject *> alloc] init];
+[customPlayerProperties setValue:@"Ginger" forKey:@"playerProperty1"];
+[customPlayerProperties setValue:[NSNumber numberWithInt:36]  forKey:@"playerProperty2"];
+[analytics SetCustomProperties:customPlayerProperties];
 
+```
 Now we are done with SDK initialization and are ready to setup events tracking.
 
 
