@@ -81,6 +81,11 @@ Let's move to the actual programming and start with the SDK initialization. To p
 
 * Last two *SetBirthday* and *SetGender* speak for themselves. For e.g  [analytics SetGender:(Gender*)Male]; and [analytics SetBirthday:12 monthBorn:02 yearBorn:1987];
 
+### Custom User Data ###
+You can set custom unique fields for each user. This fields will be used for filtering the segments from the audience of your application. Important: You can set **up to 15 custom fields for each user**.
+
+![SetCustomFields.png](http://gravitum.com/images/github/IOS/Gravitum-IOS-SetCustomFields.png)
+
 Now we are done with SDK initialization and are ready to setup events tracking.
 
 
