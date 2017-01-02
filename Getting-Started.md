@@ -89,6 +89,8 @@ You can set custom unique fields for each user. This fields will be used for fil
 NSMutableDictionary <NSString*, NSObject *> * customPlayerProperties = [[NSMutableDictionary <NSString*, NSObject *> alloc] init];
 [customPlayerProperties setValue:@"Ginger" forKey:@"playerProperty1"];
 [customPlayerProperties setValue:[NSNumber numberWithInt:36]  forKey:@"playerProperty2"];
+[customPlayerProperties setValue:[NSNumber numberWithFloat:39.5]  forKey:@"playerProperty3"];
+
 [analytics SetCustomProperties:customPlayerProperties];
 
 ```
