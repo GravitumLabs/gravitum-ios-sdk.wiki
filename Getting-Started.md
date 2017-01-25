@@ -98,9 +98,9 @@ Now we are done with SDK initialization and are ready to setup events tracking.
 
 ### Push Notifications ###
 
-Analytics Init method automaticaly registering with Apple Push Notification service(APNs), if you will turn them on with method *useNotifications*: 
+Analytics Init method automatically registers with Apple Push Notification service(APNs), if you will turn them on with method *useNotifications*: 
 ```
-#!Objective C
+```objc
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     // Override point for customization after application launch.
@@ -134,11 +134,10 @@ Analytics Init method automaticaly registering with Apple Push Notification serv
     return YES;
 }
 ```
-The next step will be send received from APNs yourDeviceToken.
-Also for analytics - listen for remote notifications. To implement this two steps copy code below and paste it to the *AppDelegate.m* script 
+The next step will be to send received from APNs yourDeviceToken.
+Also for analytics - listen for remote notifications. To implement these two steps copy the code below and paste it to the *AppDelegate.m* script 
 
-```
-#!ObjectiveC
+```objc
 -(void)application : (UIApplication *)app didRegisterForRemoteNotificationsWithDeviceToken:(nonnull NSData *)deviceToken{
 	// NSLog(@"Registered! With Data: %@", deviceToken);
 	[[Analytics getAnalytics] SetDevicePushTokenData:deviceToken];
@@ -154,7 +153,7 @@ Also for analytics - listen for remote notifications. To implement this two step
         }
 }
 ```
-Result should be like at a screenshot
+Result should be like this screenshot
 ![updateAppDelegate.png](https://bitbucket.org/repo/eqr5aR/images/1380822641-updateAppDelegate.png)
 
 Check if BundleIdentifier valid (with provisioning profile)
