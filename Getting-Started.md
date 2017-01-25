@@ -154,16 +154,16 @@ Also for analytics - listen for remote notifications. To implement these two ste
 }
 ```
 Result should be like this screenshot
-![updateAppDelegate.png](https://bitbucket.org/repo/eqr5aR/images/1380822641-updateAppDelegate.png)
+![updateAppDelegate.png](http://gravitum.com/images/github/IOS/1380822641-updateAppDelegate.png)
 
 Check if BundleIdentifier valid (with provisioning profile)
-![paste_bundle_ID.png](https://bitbucket.org/repo/eqr5aR/images/2883485339-paste_bundle_ID.png)
+![paste_bundle_ID.png](http://gravitum.com/images/github/IOS/2883485339-paste_bundle_ID.png)
 
 Check code singing identity to automatic (developer or distribution)
-![CodeSigning.png](https://bitbucket.org/repo/eqr5aR/images/2104043724-CodeSigning.png)
+![CodeSigning.png](http://gravitum.com/images/github/IOS/2104043724-CodeSigning.png)
  
 Turn On *Push Notifications* in Capabilities
-![turn_on_notification.png](https://bitbucket.org/repo/eqr5aR/images/162983476-turn_on_notification.png)
+![turn_on_notification.png](http://gravitum.com/images/github/IOS/162983476-turn_on_notification.png)
 
 ### Events Tracking ###
 The simplest way to send events is shown below. Use this method if you *don't* need to send any parameters with your event. Please use this when just the event ID will be enough for you. Take a look at the following code snippet
