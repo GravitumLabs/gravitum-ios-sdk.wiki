@@ -96,6 +96,75 @@ NSMutableDictionary <NSString*, NSObject *> * customPlayerProperties = [[NSMutab
 ```
 Now we are done with SDK initialization and are ready to setup events tracking.
 
+### Push Notifications ###
+
+Analytics Init method automaticaly registering with Apple Push Notification service(APNs), if you will turn them on with method *useNotifications*: 
+```
+#!Objective C
+
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+    // Override point for customization after application launch.
+
+    Analytics * analytics = [[Analytics getAnalytics] initWithParameters:AppToken
+                                                                AppSecret:AppSecret
+                                                                 SenderId:SenderId];
+    /////////////////////////////////////////////////////////////////////////////////
+    // Optional
+    [analytics SetUserId:   userID];
+    [analytics SetUserName: userName;
+    [analytics SetGender:   (Gender*)userGender];
+    [analytics SetBirthday: userBirthDay 
+                 monthBorn: userBirthMonth 
+                  yearBorn: userBirthYear
+    ];
+    // Optional end
+    /////////////////////////////////////////////////////////////////////////////////
+
+    // Turn ON push notifications
+    [[Analytics getAnalytics] useNotifications : YES];   //or [analytics useAnalytics : YES];
+
+    // Receive Push Notifications from APP killed state
+    if ([launchOptions objectForKey:UIApplicationLaunchOptionsRemoteNotificationKey]) {
+		[[Analytics getAnalytics] OpenedFromPush:[launchOptions objectForKey:UIApplicationLaunchOptionsRemoteNotificationKey]];
+	}
+
+    /////////////////////////////////////////////////////////////////////////////////
+    [analytics Init]; //Launch analytics;
+    
+    return YES;
+}
+```
+The next step will be send received from APNs yourDeviceToken.
+Also for analytics - listen for remote notifications. To implement this two steps copy code below and paste it to the *AppDelegate.m* script 
+
+```
+#!ObjectiveC
+-(void)application : (UIApplication *)app didRegisterForRemoteNotificationsWithDeviceToken:(nonnull NSData *)deviceToken{
+	// NSLog(@"Registered! With Data: %@", deviceToken);
+	[[Analytics getAnalytics] SetDevicePushTokenData:deviceToken];
+}
+
+-(void)application : (UIApplication *)application didReceiveRemoteNotification:(nonnull NSDictionary *)userInfo{
+	//Recieved notification
+	if(application.applicationState == UIApplicationStateInactive || application.applicationState == UIApplicationStateBackground){
+		//Notification was clicked from background or inactive state
+		[[Analytics getAnalytics] OpenedFromPush:userInfo];
+	}else{
+	//Handle remote notification received from foreground             
+        }
+}
+```
+Result should be like at a screenshot
+![updateAppDelegate.png](https://bitbucket.org/repo/eqr5aR/images/1380822641-updateAppDelegate.png)
+
+Check if BundleIdentifier valid (with provisioning profile)
+![paste_bundle_ID.png](https://bitbucket.org/repo/eqr5aR/images/2883485339-paste_bundle_ID.png)
+
+Check code singing identity to automatic (developer or distribution)
+![CodeSigning.png](https://bitbucket.org/repo/eqr5aR/images/2104043724-CodeSigning.png)
+ 
+Turn On *Push Notifications* in Capabilities
+![turn_on_notification.png](https://bitbucket.org/repo/eqr5aR/images/162983476-turn_on_notification.png)
 
 ### Events Tracking ###
 The simplest way to send events is shown below. Use this method if you *don't* need to send any parameters with your event. Please use this when just the event ID will be enough for you. Take a look at the following code snippet
