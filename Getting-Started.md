@@ -96,7 +96,7 @@ NSMutableDictionary <NSString*, NSObject *> * customPlayerProperties = [[NSMutab
 ```
 Now we are done with SDK initialization and are ready to setup events tracking.
 
-### Push Notifications ###
+### Push Notifications (Optional) ###
 
 Analytics Init method automatically registers with Apple Push Notification service(APNs), if you will turn them on with method *useNotifications*: 
 
