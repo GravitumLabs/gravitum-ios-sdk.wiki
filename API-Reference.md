@@ -199,7 +199,7 @@ Send an event with provided Id and event data/params.
     [[Analytics getAnalytics] SendEvent:@"sample_event" data:eventData];
 ```
 
-## *SendPurchaseEvent* ##
+## *SendMonetaryEvent* ##
 This specific Analytics event type is used to record a Purchase event. The common approach is to track the In-App Purchases with such kind of events. So, send this event on every successful In-App Purchase. Provide the product Id, price and the currency code of the real In-App Purchase. All these events you will find in one place in Gravitum Dashboard.
 
 **Parameters**:
