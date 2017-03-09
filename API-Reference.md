@@ -6,7 +6,7 @@
 * *SetDevicePushToken*
 * *SetBirthday*
 * *SetGender*
-* *initWithParamatters*
+* *initWithParameters*
 * *Init*
 * *SendEvent*
 * *SendMonetaryEvent*
@@ -25,7 +25,7 @@ SetUserId is optional method. You may provide your own user id as the unique use
 
 ```ruby
 #!Objective C
-Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
+Analytics * analytics = [[Analytics getAnalytics] initWithParameters:AppToken
                                                             AppSecret:AppSecret
                                                              SenderId:SenderId];
 [analytics SetUserId:user_id];
@@ -44,7 +44,7 @@ To provide the user name use *SetUserName* method with the string name. Unlike t
 
 ```ruby
 #!Objective C
-Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
+Analytics * analytics = [[Analytics getAnalytics] initWithParameters:AppToken
                                                             AppSecret:AppSecret
                                                              SenderId:SenderId];
 [analytics SetUserName:user_name];
@@ -63,7 +63,7 @@ Set user's Facebook Id via *SetFacebookId* method call. The common approach if t
 
 ```ruby
 #!Objective C
-Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
+Analytics * analytics = [[Analytics getAnalytics] initWithParameters:AppToken
                                                             AppSecret:AppSecret
                                                              SenderId:SenderId];
 [analytics SetFacebookId: facebookId];
@@ -82,7 +82,7 @@ If you have your own push notifications service implementation, you may use SetD
 
 ```ruby
 #!Objective C
-Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
+Analytics * analytics = [[Analytics getAnalytics] initWithParameters:AppToken
                                                             AppSecret:AppSecret
                                                              SenderId:SenderId];
 [analytics SetDevicePushToken:pushToken];
@@ -102,7 +102,7 @@ The name of this method speaks for itself. Provide the user birthday via *int*'s
 **Example**:
 
 ```ruby
-Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
+Analytics * analytics = [[Analytics getAnalytics] initWithParameters:AppToken
                                                             AppSecret:AppSecret
                                                              SenderId:SenderId];
 [analytics SetBirthday:userBirthDay
@@ -123,14 +123,14 @@ The name of this method speaks for itself. Provide the user gender via *Gender* 
 
 ```ruby
 #!Objective C
-Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
+Analytics * analytics = [[Analytics getAnalytics] initWithParameters:AppToken
                                                             AppSecret:AppSecret
                                                              SenderId:SenderId];
 [analytics SetGender:(Gender*)Male];
 [analytics Init];
 ```
 
-## *initWithParamatters* & *Init* ##
+## *initWithParameters* & *Init* ##
 The main required methods you need to call to set up Gravitum Analytics. To properly initialize Gravitum iOS SDK add the following code to the *didFinishLaunchingWithOptions* method on your AppDelegate.m class.
 
 **Parameters**:
@@ -147,7 +147,7 @@ The main required methods you need to call to set up Gravitum Analytics. To prop
 ```ruby
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
 
-    Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
+    Analytics * analytics = [[Analytics getAnalytics] initWithParameters:AppToken
                                                                 AppSecret:AppSecret
                                                                  SenderId:SenderId];
     [analytics Init]; //Launch analytics;
