@@ -114,7 +114,7 @@ NSMutableDictionary<NSString*,NSObject*>* eventData = [[NSMutableDictionary<NSSt
 ```
 
 ### Commercial Events Tracking ###
-One more specific Analytics event type is a *Purchase event*. The common approach is to track the In-App Purchases with such kind of events. So, send this event on every successful In-App Purchase. Provide the *product Id, price* and the *currency code* of the real In-App Purchase. These events are separately captured from ordinary gameplay or custom events. Please see _SendPurchaseEvent_ in the [API reference](https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/API-Reference) section for more details.
+One more specific Analytics event type is a *Purchase event*. The common approach is to track the In-App Purchases with such kind of events. So, send this event on every successful In-App Purchase. Provide the *product Id, price* and the *currency code* of the real In-App Purchase. These events are separately captured from ordinary gameplay or custom events. Please see _SendMonetaryEvent_ in the [API reference](https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/API-Reference) section for more details.
 
 For currency codes: please use 3digit [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217)codes.
 
