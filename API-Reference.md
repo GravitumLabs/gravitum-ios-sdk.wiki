@@ -71,7 +71,7 @@ Analytics * analytics = [[Analytics getAnalytics] initWithParamatters:AppToken
 ```
 
 ## *SetDevicePushToken* ##
-If you have your own push notifications service implementation, you may use SetDevicePushToken method to provide the unique Id for each user device. If you don't pass any particular token, the Gravitum will generate push token by itself according to the Google Cloud Messaging SenderId you provided with the Init method.
+If you have your own push notifications service implementation, you may use SetDevicePushToken method to provide the unique Id for each user device. If you don't pass any particular token, Gravitum will generate push token by itself via code in the the Init method.
 
 **Parameters**:
 
