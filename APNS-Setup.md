@@ -1,3 +1,8 @@
+### **Admin Panel Setup**
+In order to enable the Gravitum servers to send push notifications to iOS devices, please follow the following steps:
+![](http://gravitum.com/images/github/IOS/Add-APNS.jpg)
+![](http://gravitum.com/images/github/IOS/Add-APNS2.jpg)
+
 ### **Push Notifications**
 
 Analytics Init method automatically registers with Apple Push Notification service(APNs), push notifications are turned on with method *useNotifications*:
