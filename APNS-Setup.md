@@ -3,7 +3,7 @@ In order to enable the Gravitum servers to send push notifications to iOS device
 Find your game in the Gravitum Admin panel under Projects > List. Select the apple icon next to your game.
 ![](http://gravitum.com/images/github/IOS/Add-APNS.jpg)
 
-Please configure APNS for your game on Itunesconnect and locate the .p12 or .pem file. Upload the file on the Gravitum admin panel and enter the associated password.
+Please configure APNS for your game on iTunes Connect and locate the .p12 or .pem file. Upload the file on the Gravitum admin panel and enter the associated password.
 ![](http://gravitum.com/images/github/IOS/Add-APNS2.jpg)
 
 ### **Push Notifications**
