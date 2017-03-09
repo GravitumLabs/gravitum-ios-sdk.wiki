@@ -96,6 +96,50 @@ NSMutableDictionary <NSString*, NSObject *> * customPlayerProperties = [[NSMutab
 ```
 Now we are done with SDK initialization and are ready to setup events tracking.
 
+
+### Events Tracking ###
+The simplest way to send events is shown below. Use this method if you *don't* need to send any parameters with your event. Please use this when just the event ID will be enough for you. Take a look at the following code snippet
+
+```objc
+
+[[Analytics getAnalytics] SendEvent:@"First_Start"];
+```
+To send a custom event with a data *bundle* (i.e. custom params) use the following code sample. You can provide any event data you want as a NSDictionary or NSMutableDictionary. What data to send with an analytics event depends on your game project.
+
+```objc
+NSMutableDictionary<NSString*,NSObject*>* eventData = [[NSMutableDictionary<NSString*,NSObject*> alloc] init];
+[eventData setValue:@"Hello_data" forKey:@"custom_string_data"];
+[eventData setValue:[NSNumber numberWithInteger:10101] forKey:@"custom_int_data"];
+[[Analytics getAnalytics] SendEvent:@"sample_event" data:eventData];
+```
+
+### Commercial Events Tracking ###
+One more specific Analytics event type is a *Purchase event*. The common approach is to track the In-App Purchases with such kind of events. So, send this event on every successful In-App Purchase. Provide the *product Id, price* and the *currency code* of the real In-App Purchase. These events are separately captured from ordinary gameplay or custom events.
+
+For currency code: please use 3digit [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217)codes.
+
+```objc
+
+[[Analytics getAnalytics] SendMonetaryEvent:@"coins" price:0.99 currency:@"USD"];
+```
+## Session Tracking ##
+The last but not least is session tracking feature of Gravitum Service. To setup tracking you have to add two method calls in the right places of your *AppDelegate.m* class. The first one is *[[Analytics getAnalytics] SessionStart];*. Add this method to *applicationDidBecomeActive* method as shown below.
+```objc
+
+- (void)applicationDidBecomeActive:(UIApplication *)application {
+    [[Analytics getAnalytics] SessionStart];
+}
+```
+*[[Analytics getAnalytics] SessionEnd];* method should be called from *applicationWillResignActive* method from you main activity.
+```objc
+
+- (void)applicationWillResignActive:(UIApplication *)application {
+    [[Analytics getAnalytics] SessionEnd];
+}
+```
+![SessionTracking.png](http://gravitum.com/images/github/IOS/2405111231-SessionTracking.png)
+**Important:** You shouldn't send any events recording session lengths. All the duration tracking events will be sent under the hood. If you need more detailed information about each API, you can find all the SDK API References [here](https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/API-Reference).
+
 ### Push Notifications (Optional) ###
 
 Analytics Init method automatically registers with Apple Push Notification service(APNs), if you will turn them on with method *useNotifications*: 
@@ -164,48 +208,4 @@ Check code singing identity to automatic (developer or distribution)
  
 Turn On *Push Notifications* in Capabilities
 ![turn_on_notification.png](http://gravitum.com/images/github/IOS/162983476-turn_on_notification.png)
-
-### Events Tracking ###
-The simplest way to send events is shown below. Use this method if you *don't* need to send any parameters with your event. Please use this when just the event ID will be enough for you. Take a look at the following code snippet
-
-```objc
-
-[[Analytics getAnalytics] SendEvent:@"First_Start"];
-```
-To send a custom event with a data *bundle* (i.e. custom params) use the following code sample. You can provide any event data you want as a NSDictionary or NSMutableDictionary. What data to send with an analytics event depends on your game project.
-
-```objc
-NSMutableDictionary<NSString*,NSObject*>* eventData = [[NSMutableDictionary<NSString*,NSObject*> alloc] init];
-[eventData setValue:@"Hello_data" forKey:@"custom_string_data"];
-[eventData setValue:[NSNumber numberWithInteger:10101] forKey:@"custom_int_data"];
-[[Analytics getAnalytics] SendEvent:@"sample_event" data:eventData];
-```
-
-### Commercial Events Tracking ###
-One more specific Analytics event type is a *Purchase event*. The common approach is to track the In-App Purchases with such kind of events. So, send this event on every successful In-App Purchase. Provide the *product Id, price* and the *currency code* of the real In-App Purchase. These events are separately captured from ordinary gameplay or custom events.
-
-For currency code: please use 3digit [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217)codes.
-
-```objc
-
-[[Analytics getAnalytics] SendMonetaryEvent:@"coins" price:0.99 currency:@"USD"];
-```
-## Session Tracking ##
-The last but not least is session tracking feature of Gravitum Service. To setup tracking you have to add two method calls in the right places of your *AppDelegate.m* class. The first one is *[[Analytics getAnalytics] SessionStart];*. Add this method to *applicationDidBecomeActive* method as shown below.
-```objc
-
-- (void)applicationDidBecomeActive:(UIApplication *)application {
-    [[Analytics getAnalytics] SessionStart];
-}
-```
-*[[Analytics getAnalytics] SessionEnd];* method should be called from *applicationWillResignActive* method from you main activity.
-```objc
-
-- (void)applicationWillResignActive:(UIApplication *)application {
-    [[Analytics getAnalytics] SessionEnd];
-}
-```
-![SessionTracking.png](http://gravitum.com/images/github/IOS/2405111231-SessionTracking.png)
-**Important:** You shouldn't send any events recording session lengths. All the duration tracking events will be sent under the hood. If you need more detailed information about each API, you can find all the SDK API References [here](https://github.com/GravitumLabs/gravitum-ios-sdk/wiki/API-Reference).
-
 
